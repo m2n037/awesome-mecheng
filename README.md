@@ -638,6 +638,13 @@ Script based modeller
 #### BRL-CAD
 >Website: [http://brlcad.org/](http://brlcad.org/)
 
+#### Cota
+>Website: [https://mxchristian17.github.io/cota/](https://mxchristian17.github.io/cota/)
+
+Browser-based 2D/3D CAD with a command line: DWG open and save, STEP import and export, drawing sheets to PDF
+
+*Geometric Kernel* [OpenCASCADE](https://dev.opencascade.org/) (WebAssembly)
+
 <details><summary><b>Coming Soon</b></summary>
 <!-- Empty sections Bloat: move out when ready  -->
 
