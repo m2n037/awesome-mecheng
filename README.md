@@ -341,6 +341,7 @@ I got inspiration from the countless awesome lists in github.
 ### Robotics
 * [Awesome Robotics List](https://github.com/Kiloreux/awesome-robotics), by [@Kiloreux](https://github.com/kiloreux) `github`
 * [A Mathematical Introduction to Robotic Manipulation](http://www.cds.caltech.edu/~murray/mlswiki/?title=First_edition) `Caltech.edu`
+* [BotsTest](https://botstest.com/), [Tabletop robot-arm roadmap](https://botstest.com/roadmaps/learn/first-tabletop-arm/) covering workspace, calibration, and task sequencing.
 
 ---
 <div align="right">
