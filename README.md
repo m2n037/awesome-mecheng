@@ -403,6 +403,7 @@ I got inspiration from the countless awesome lists in github.
 * [Computer Aided Design in Mechanical Engineering](http://www.cgeo.ulg.ac.be/CAO/) *Slides* `ULiege.be`
 
 #### Learning and Tutorials
+* [Your first part in SolidCraft](https://solidcraftguide.com/solidcraft-tutorial), a worked exercise in constraining a sketch, extruding a part, and choosing an export format.
 * [Vertanux1](http://www.vertanux1.com/), Training Guides: Creo, Solidworks, NX, Inventor, Rhino3d.
   * [vertanux1's channel](https://www.youtube.com/user/vertanux1/) `youtube`
 
