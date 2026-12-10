@@ -153,6 +153,7 @@ I got inspiration from the countless awesome lists in github.
 * [Thermopedia](http://www.thermopedia.com/)
 * [Wolverine Industries](http://www.wlv.com/products/thermal-management-databooks.html)
 * [Omega Engineering](http://www.omega.com/techref/)
+* [SpaceJobs.Now](https://spacejobs.now/space-internships), live mechanical, propulsion, structures, and manufacturing jobs and internships pulled nightly from 150+ space and aerospace companies' careers sites
 * [Electrical Training](http://electricaltrainingalliance.org/Resources/Authentication)
 * [NASA Technical Report Server](http://ntrs.nasa.gov/search.jsp)
 #### Patents
