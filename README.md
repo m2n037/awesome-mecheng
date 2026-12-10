@@ -129,6 +129,7 @@ I got inspiration from the countless awesome lists in github.
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
+* [Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator), free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional mass from a user-supplied density
 * [MechaniCalc](https://mechanicalc.com/), mechanical calculator with extensive documentation
 * [WolframAlpha](https://www.wolframalpha.com/)
 
