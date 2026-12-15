@@ -613,6 +613,14 @@ Cloud based FEA/CFD
 
 Cloud Based CAD
 
+#### openSolid
+>Website: [https://github.com/winterlzd/openSolid](https://github.com/winterlzd/openSolid)
+
+Parametric CAD prototype for modeling parts from sketches and generating engineering drawings.
+
+* [Flange modeling example](https://github.com/winterlzd/openSolid/blob/main/README.en.md), from a base plate to a finished part with a bolt pattern
+* [Python SDK](https://github.com/winterlzd/openSolid/tree/main/sdk/python), for scripting part variants and geometry checks
+
 ###### OpenSource
 
 #### FreeCAD
