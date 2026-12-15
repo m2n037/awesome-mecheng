@@ -118,6 +118,7 @@ I got inspiration from the countless awesome lists in github.
 #### <a name="database"></a>Databases
 * [MatWeb](http://www.matweb.com/), database of material properties
 * [MatBase](https://www.matbase.com/), database of material properties
+* [MaterialSelect](https://materialselect.com), free database of 250 engineering materials with side-by-side comparison, material selector, weight and ISO 286 tolerance calculators
 * [McMaster-Carr](https://www.mcmaster.com/), components supplier with 3D models and drawings
 * [Traceparts online](https://www.tracepartsonline.net/), CAD parts library
 * [3D Cad Browser](https://www.3dcadbrowser.com/), 3D models
