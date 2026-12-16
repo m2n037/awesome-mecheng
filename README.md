@@ -126,6 +126,7 @@ I got inspiration from the countless awesome lists in github.
 * [Direct Industry](http://pdf.directindustry.com/), online catalogs
 
 #### <a name="calculator"></a>Online Calculators
+* [3D Connector Lab](https://mm7382.github.io/pec-ai-agent-training/connector-offset-clearance-calculator.html?lang=en), free browser-based connector-to-panel clearance calculator with interactive 3D fit checks and CSV batch calculations
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
