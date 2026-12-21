@@ -126,6 +126,7 @@ I got inspiration from the countless awesome lists in github.
 * [Direct Industry](http://pdf.directindustry.com/), online catalogs
 
 #### <a name="calculator"></a>Online Calculators
+* [CalcScientist](https://calcscientist.com/calculators/), free browser-based engineering calculators for thermal (IAPWS-IF97 steam tables), fluids, HVAC, electrical, and process design with documented formulas, worked examples, and test cases
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
