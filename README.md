@@ -128,6 +128,7 @@ I got inspiration from the countless awesome lists in github.
 #### <a name="calculator"></a>Online Calculators
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
+* [FeuTex Slider Crank Position and Velocity](https://feutex.com/tools/slider-crank-position/), compare piston displacement and velocity at different crank angles
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
 * [MechaniCalc](https://mechanicalc.com/), mechanical calculator with extensive documentation
 * [WolframAlpha](https://www.wolframalpha.com/)
