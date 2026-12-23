@@ -124,6 +124,7 @@ I got inspiration from the countless awesome lists in github.
 * [GrabCAD](https://grabcad.com/), models' library and tutorials
 * [Thingiverse](https://www.thingiverse.com/), CAD parts, especially for 3D printing
 * [Direct Industry](http://pdf.directindustry.com/), online catalogs
+* [EVST Engineer Assistant](https://evstea.com/en), industrial robot alarm codes, OEM manuals, and whole-robot 3D STEP CAD models
 
 #### <a name="calculator"></a>Online Calculators
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
