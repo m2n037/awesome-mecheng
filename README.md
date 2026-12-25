@@ -131,6 +131,7 @@ I got inspiration from the countless awesome lists in github.
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
 * [MechaniCalc](https://mechanicalc.com/), mechanical calculator with extensive documentation
 * [WolframAlpha](https://www.wolframalpha.com/)
+* [Open HX Studio](https://github.com/ltt2003m-hash/open-hx-studio), open-source heat-exchanger thermo-hydraulic solver, acid dew-point calculator, and DN15–DN600 five-standard flange CAD (DXF/STL) workbench
 
 #### <a name="tool"></a>Tools and Programs
 * [Linkage](http://blog.rectorsquid.com/linkage-mechanism-designer-and-simulator/), quick prototyping of linkage mechanism
