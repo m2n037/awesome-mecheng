@@ -127,6 +127,7 @@ I got inspiration from the countless awesome lists in github.
 
 #### <a name="calculator"></a>Online Calculators
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
+* [Engineering Desk Calculators](https://chang-gi-kim.github.io/engineering-tools/), free browser-based calculators for ASME/KS pipe schedule & fluid velocity, metric bolt torque, ISO 286 shaft/hole fits, and pump hydraulic power
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
 * [MechaniCalc](https://mechanicalc.com/), mechanical calculator with extensive documentation
