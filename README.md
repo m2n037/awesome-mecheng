@@ -129,6 +129,7 @@ I got inspiration from the countless awesome lists in github.
 * [Desmos](https://www.desmos.com/calculator), online graphing calculator
 * [EngineeringPaper.xyz](https://engineeringpaper.xyz), engineering calculator with units support, plotting, and equation solving
 * [fxSolver](https://www.fxsolver.com/), solver for engineering and scientific equations
+* [Machina](https://machina.chat/demos/piccole-serie/?esempio=sei-ore), compare estimated and actual machining costs with a [worked example](https://machina.chat/blog/posts/margine-commessa-officina/) for a 50-part batch (in Italian)
 * [MechaniCalc](https://mechanicalc.com/), mechanical calculator with extensive documentation
 * [WolframAlpha](https://www.wolframalpha.com/)
 
